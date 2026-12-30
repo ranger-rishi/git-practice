@@ -9,7 +9,7 @@ class Node
     int val;
     Node()
     {
-        val=0;
+        val=1;
         right=nullptr;
         left=nullptr;
     }
