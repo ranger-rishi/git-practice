@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 hey there ! what's up ?
+=======
+hi dear! why fear when mr. srunchie is here 
+
+>>>>>>> new
