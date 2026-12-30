@@ -9,7 +9,6 @@ struct Node
     int val;
     Node()
     {
-        right=nullptr;
         left=nullptr;
     }
 };
